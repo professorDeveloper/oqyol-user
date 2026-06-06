@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <rect width="200" height="200" rx="44" fill="#FFC107"/>
+
+  <path d="M 50 172
+           Q 40 172 42 164
+           L 84 56
+           Q 86 50 92 50
+           L 108 50
+           Q 114 50 116 56
+           L 158 164
+           Q 160 172 150 172 Z" fill="#111111"/>
+
+  <rect x="93"   y="140" width="14" height="22" rx="7"   fill="#FFC107"/>
+  <rect x="94.5" y="108" width="11" height="17" rx="5.5" fill="#FFC107"/>
+  <rect x="96"   y="82"  width="8"  height="13" rx="4"   fill="#FFC107"/>
+  <rect x="97"   y="62"  width="6"  height="10" rx="3"   fill="#FFC107"/>
+</svg>

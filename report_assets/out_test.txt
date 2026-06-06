@@ -1,0 +1,15 @@
+00:00 +0: loading test/phone_formatter_test.dart
+00:00 +0: test/phone_formatter_test.dart: UzPhoneFormatter.toE164 adds the +998 country code to 9 local digits
+00:00 +1: test/phone_formatter_test.dart: UzPhoneFormatter.toE164 keeps a number that already contains 998
+00:00 +2: test/phone_formatter_test.dart: UzPhoneFormatter.toE164 strips spaces, brackets and dashes before normalising
+00:00 +3: test/phone_formatter_test.dart: UzPhoneFormatter.pretty formats a valid E.164 number into grouped digits
+00:00 +4: test/phone_formatter_test.dart: UzPhoneFormatter.pretty returns the input unchanged when length is invalid
+00:00 +5: test/region_match_test.dart: matches when the address contains an admin suffix
+00:00 +6: test/region_match_test.dart: ignores apostrophes and casing differences
+00:00 +7: test/region_match_test.dart: returns null when no region is present in the address
+00:00 +8: test/region_match_test.dart: returns null for empty input
+00:00 +9: test/status_chip_test.dart: shows "Looking for driver" for an open order
+00:00 +10: test/status_chip_test.dart: shows "Looking for driver" for an open order
+00:00 +11: test/status_chip_test.dart: shows "Driver on the way" for an accepted order
+00:00 +12: test/status_chip_test.dart: renders inside a rounded container
+00:00 +13: All tests passed!
